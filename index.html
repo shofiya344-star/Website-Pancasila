@@ -1098,7 +1098,7 @@
       <!-- Navigasi Alur DHETIK Mobile Friendly -->
       <nav class="nav-bar" aria-label="Alur DHETIK">
         <a href="#beranda" class="nav-link active" data-step="beranda">🏠 Beranda</a>
-        <a href="#d" class="nav-link" data-step="d">🌅 D – Mulai <span class="status-check" id="check-d"></span></a>
+        <a href="#d" class="nav-link" data-step="d">🌅 D – Dekatkan <span class="status-check" id="check-d"></span></a>
         <a href="#h" class="nav-link" data-step="h">🔗 H – Hubungkan <span class="status-check" id="check-h"></span></a>
         <a href="#e" class="nav-link" data-step="e">🧭 E – Eksplorasi <span class="status-check" id="check-e"></span></a>
         <a href="#t" class="nav-link" data-step="t">💬 T – Tukar Gagasan <span class="status-check" id="check-t"></span></a>
@@ -1220,13 +1220,20 @@
             </ul>
           </div>
 
-          <!-- Video Pengantar -->
+          <!-- Video Panduan Penggunaan Website -->
           <div class="card" style="border-top: 6px solid #0284c7;">
-            <h3>📺 Ruang Video Belajar</h3>
-            <div id="video-container" style="margin-top: 12px; background: #f8fafc; border: 2px dashed #cbd5e1; border-radius: var(--radius-md); padding: 32px 16px; text-align: center;">
-              <div style="font-size: 48px; margin-bottom: 8px;">🎬</div>
-              <p style="font-weight: 700; color: #475569;" id="video-placeholder-text">Video akan ditambahkan oleh guru.</p>
-              <p style="font-size: 15px; color: #94a3b8; margin-top: 4px;">Kamu tetap bisa langsung berpetualang ke tahap berikutnya!</p>
+            <h3>📺 Panduan Penggunaan Website</h3>
+            <p style="color: #64748b; margin-bottom: 12px; font-size: 16px;">Tonton video singkat berikut untuk mengetahui cara menggunakan website ini:</p>
+            <div id="video-container" style="margin-top: 10px; border-radius: var(--radius-md); overflow: hidden; border: 2px solid #bae6fd; background: #0f172a; position: relative; width: 100%; aspect-ratio: 16 / 9;">
+              <iframe
+                src="https://www.youtube.com/embed/BEmkF0H7RCc"
+                title="Panduan Penggunaan Website"
+                style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+                loading="lazy">
+              </iframe>
             </div>
           </div>
         </div>
@@ -1390,7 +1397,7 @@
 
           <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 12px;">
             <h3>📖 Cerita: Rani dan Aturan di Rumah</h3>
-            <button type="button" class="btn-audio" onclick="playStoryRaniD()">🔊 Dengarkan Cerita</button>
+            <button type="button" class="btn-audio" onclick="playAudioFiles(['/assets/aistudio/1201_fc06a547.MP3'], this)">🔊 Dengarkan Cerita</button>
           </div>
 
           <div style="display:flex; gap:20px; align-items:center; background: #fffbeb; padding: 20px; border-radius: var(--radius-md); border: 2px solid #fde68a; flex-wrap: wrap;">
@@ -2953,7 +2960,7 @@
           <h4 style="color:#ffffff; margin-bottom:8px;">Tautan Cepat:</h4>
           <div class="footer-links">
             <a href="#beranda">Beranda</a>
-            <a href="#d">Mulai (D)</a>
+            <a href="#d">Dekatkan (D)</a>
             <a href="#h">Hubungkan (H)</a>
             <a href="#e">Eksplorasi (E)</a>
             <a href="#t">Tukar Gagasan (T)</a>
